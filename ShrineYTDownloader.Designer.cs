@@ -84,6 +84,7 @@
             tabPage2 = new TabPage();
             tabPage3 = new TabPage();
             tlp_Settings = new TableLayoutPanel();
+            chk_ImpersonateChrome = new CheckBox();
             btn_GetCookies = new Button();
             chk_SkipExistingDL = new CheckBox();
             groupBox_CookiesTxt = new GroupBox();
@@ -141,7 +142,6 @@
             wikiToolStripMenuItem = new ToolStripMenuItem();
             toolStripMenuItem1 = new ToolStripMenuItem();
             toolTip1 = new ToolTip(components);
-            chk_ImpersonateChrome = new CheckBox();
             tlp_ListUpdater.SuspendLayout();
             groupBox_ytdlpver.SuspendLayout();
             groupBox_Channel.SuspendLayout();
@@ -920,6 +920,17 @@
             tlp_Settings.Size = new Size(704, 542);
             tlp_Settings.TabIndex = 0;
             // 
+            // chk_ImpersonateChrome
+            // 
+            chk_ImpersonateChrome.AutoSize = true;
+            chk_ImpersonateChrome.Dock = DockStyle.Fill;
+            chk_ImpersonateChrome.Location = new Point(563, 306);
+            chk_ImpersonateChrome.Name = "chk_ImpersonateChrome";
+            chk_ImpersonateChrome.Size = new Size(138, 51);
+            chk_ImpersonateChrome.TabIndex = 35;
+            chk_ImpersonateChrome.Text = "Impersonate Chrome";
+            chk_ImpersonateChrome.UseVisualStyleBackColor = true;
+            // 
             // btn_GetCookies
             // 
             btn_GetCookies.Cursor = Cursors.Hand;
@@ -1535,17 +1546,6 @@
             toolStripMenuItem1.Name = "toolStripMenuItem1";
             toolStripMenuItem1.Size = new Size(14, 24);
             // 
-            // chk_ImpersonateChrome
-            // 
-            chk_ImpersonateChrome.AutoSize = true;
-            chk_ImpersonateChrome.Dock = DockStyle.Fill;
-            chk_ImpersonateChrome.Location = new Point(563, 306);
-            chk_ImpersonateChrome.Name = "chk_ImpersonateChrome";
-            chk_ImpersonateChrome.Size = new Size(138, 51);
-            chk_ImpersonateChrome.TabIndex = 35;
-            chk_ImpersonateChrome.Text = "Impersonate Chrome";
-            chk_ImpersonateChrome.UseVisualStyleBackColor = true;
-            // 
             // ShrineYTDownloader
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -1557,7 +1557,7 @@
             MainMenuStrip = menuStrip1;
             MinimumSize = new Size(460, 400);
             Name = "ShrineYTDownloader";
-            Text = "ShrineYTDownloader v1.5.3";
+            Text = "ShrineYTDownloader v1.5.4";
             tlp_ListUpdater.ResumeLayout(false);
             tlp_ListUpdater.PerformLayout();
             groupBox_ytdlpver.ResumeLayout(false);

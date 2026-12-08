@@ -589,7 +589,12 @@ namespace ShrineYTDownloader
             if (!isFromTextFile)
                 args += $" {videoURL}";
             else
-                args += $" -a \"{Path.GetFullPath(videoURL)}\"";
+            {
+                string urlsTxtPath = Path.GetFullPath(videoURL).Trim('\"').Trim('\'');
+                if (urlsTxtPath.Contains(" "))
+                    urlsTxtPath = $"\"{urlsTxtPath}\"";
+                args += $" -a {urlsTxtPath}";
+            }
 
             return args;
         }
